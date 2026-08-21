@@ -1,0 +1,5 @@
+<svg viewBox="-30 -30 520 160" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(10, 10) skewX(-10)">
+    <path fill="#000000" fill-rule="evenodd" d="M 100 20 L 80 0 H 20 L 0 20 V 40 L 20 60 H 60 L 80 80 H 0 V 100 H 80 L 100 80 V 60 L 80 40 H 40 L 20 20 Z M 200 0 H 120 V 100 H 200 L 190 80 H 140 V 60 H 180 L 170 50 L 180 40 H 140 V 20 H 190 Z M 220 100 V 20 L 240 0 H 265 L 280 20 L 295 0 H 320 L 340 20 V 100 H 315 V 35 L 280 70 L 245 35 V 100 Z M 390 0 H 430 L 460 30 V 70 L 430 100 H 390 L 360 70 V 30 Z M 395 20 H 425 L 440 35 V 65 L 425 80 H 395 L 380 65 V 35 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "shop": "التسوق",
+    "brands": "الماركات",
+    "new_arrivals": "وصل حديثاً",
+    "best_sellers": "الأكثر مبيعاً",
+    "about_us": "من نحن",
+    "contact": "تواصل معنا",
+    "search_placeholder": "ابحث عن المنتجات..."
+  },
+  "hero": {
+    "premium_sneakers": "أحذية فاخرة",
+    "own_every_step": "امتلك كل خطوة",
+    "shop_now": "تسوق الآن"
+  },
+  "sections": {
+    "shop_by_brand": "تسوق حسب الماركة",
+    "new_arrivals": "وصل حديثاً",
+    "discover_latest": "اكتشف أحدث الأحذية",
+    "best_sellers": "الأكثر مبيعاً",
+    "shop_popular": "تسوق أحدث الأنماط شعبية",
+    "view_all": "عرض الكل"
+  },
+  "features": {
+    "authentic": "أصلية 100% مضمونة",
+    "free_shipping": "شحن مجاني للطلبات فوق 150 دولار",
+    "easy_returns": "إرجاع سهل سياسة إرجاع لمدة 14 يوماً",
+    "secure_payment": "دفع آمن 100% عملية شراء آمنة"
+  },
+  "footer": {
+    "description": "أحذية فاخرة. أفضل الماركات. جودة موثوقة. امتلك كل خطوة.",
+    "shop": "تسوق",
+    "all_products": "كل المنتجات",
+    "sale": "تخفيضات",
+    "help": "مساعدة",
+    "faq": "الأسئلة الشائعة",
+    "shipping_info": "معلومات الشحن",
+    "returns_exchanges": "الإرجاع والاستبدال",
+    "size_guide": "دليل المقاسات",
+    "about": "حول",
+    "terms": "الشروط والأحكام",
+    "privacy": "سياسة الخصوصية",
+    "newsletter_title": "النشرة البريدية",
+    "newsletter_desc": "اشترك للحصول على عروض خاصة، هدايا مجانية، وصفقات لا تفوت.",
+    "email_placeholder": "أدخل بريدك الإلكتروني",
+    "rights": "© 2024 سيمو. جميع الحقوق محفوظة."
+  }
+}

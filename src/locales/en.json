@@ -1,0 +1,49 @@
+{
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "brands": "Brands",
+    "new_arrivals": "New Arrivals",
+    "best_sellers": "Best Sellers",
+    "about_us": "About Us",
+    "contact": "Contact",
+    "search_placeholder": "Search products..."
+  },
+  "hero": {
+    "premium_sneakers": "PREMIUM SNEAKERS",
+    "own_every_step": "OWN EVERY STEP",
+    "shop_now": "SHOP NOW"
+  },
+  "sections": {
+    "shop_by_brand": "SHOP BY BRAND",
+    "new_arrivals": "NEW ARRIVALS",
+    "discover_latest": "DISCOVER THE LATEST SNEAKERS",
+    "best_sellers": "BEST SELLERS",
+    "shop_popular": "SHOP OUR MOST POPULAR STYLES",
+    "view_all": "VIEW ALL"
+  },
+  "features": {
+    "authentic": "100% AUTHENTIC GUARANTEED",
+    "free_shipping": "FREE SHIPPING ON ORDERS OVER $150",
+    "easy_returns": "EASY RETURNS 14 DAYS RETURN POLICY",
+    "secure_payment": "SECURE PAYMENT 100% SAFE CHECKOUT"
+  },
+  "footer": {
+    "description": "Premium Sneakers. Top Brands. Trusted Quality. Own Every Step.",
+    "shop": "SHOP",
+    "all_products": "All Products",
+    "sale": "Sale",
+    "help": "HELP",
+    "faq": "FAQ",
+    "shipping_info": "Shipping Info",
+    "returns_exchanges": "Returns & Exchanges",
+    "size_guide": "Size Guide",
+    "about": "ABOUT",
+    "terms": "Terms & Conditions",
+    "privacy": "Privacy Policy",
+    "newsletter_title": "NEWSLETTER",
+    "newsletter_desc": "Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.",
+    "email_placeholder": "Enter your email",
+    "rights": "© 2024 SEMO. All Rights Reserved."
+  }
+}
